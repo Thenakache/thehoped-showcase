@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Vivek Puhal · Work showcase</title>
+<meta name="claude:search" content="A portfolio showcase of finished creative and tech work: three animated vertical Reels about using AI at work, a Reel script writing tool and a study abroad university fee finder, plus the Instagram pages and YouTube Shorts behind them. Visitors watch the Reels play in phone frames and read what each tool does. Dark midnight blue design with teal and gold, like a creator's work reel or case study page.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#050d1f;--band:#0a1f3d;--deep:#0b3f5a;--ink:#f4f1ea;--dim:rgba(244,241,234,.68);--teal:#3fe0d0;--sky:#8fdcff;--gold:#f6c453;--line:rgba(255,255,255,.14)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Montserrat,system-ui,sans-serif;line-height:1.05;margin:0}
+h1{font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-1px}
+h2{font-size:clamp(30px,4.2vw,44px);font-weight:800;letter-spacing:-.5px}
+h3{font-size:22px;font-weight:700}
+p{margin:0}
+a{color:var(--teal)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 20px}
+header{background:radial-gradient(900px 600px at 80% 20%,var(--deep),transparent 70%),radial-gradient(700px 500px at 10% 90%,#0d2b4f,transparent 70%),var(--band);padding:56px 0 64px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:40px;align-items:center}
+.who{font-weight:600;color:var(--gold);margin-bottom:16px}
+.lead{font-size:18px;color:var(--dim);margin-top:20px;max-width:34em}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+.tags span{border:1px solid var(--line);background:rgba(255,255,255,.06);border-radius:99px;padding:6px 14px;font-size:14px}
+.phones{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.phone{border-radius:28px;padding:8px;background:linear-gradient(160deg,#25344f,#0c1526);box-shadow:0 24px 60px rgba(0,0,0,.5),0 0 0 1px var(--line)}
+.phone video{display:block;width:100%;aspect-ratio:9/16;border-radius:21px;background:#000;object-fit:cover}
+.phones .phone:nth-child(2){transform:translateY(-22px)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+.intro{color:var(--dim);margin-top:14px;max-width:44em;font-size:17px}
+.reels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin-top:40px}
+.reel h3{margin-top:20px}
+.reel p{color:var(--dim);margin-top:8px}
+.made{margin-top:28px;color:var(--dim);font-size:14px}
+.tool{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:40px;align-items:center;margin-top:44px}
+.tool.flip .shot{order:-1}
+.shot{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45),0 0 0 1px var(--line)}
+.shot img{display:block;width:100%;height:auto}
+.kicker{font-weight:600;color:var(--teal);margin-bottom:10px}
+.tool p{color:var(--dim);margin-top:14px}
+.tool ul{margin:18px 0 0;padding:0;list-style:none}
+.tool li{padding:10px 0;border-top:1px solid var(--line)}
+.tool li b{color:var(--gold);font-weight:600}
+.pages{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:40px}
+.card{background:linear-gradient(160deg,rgba(255,255,255,.08),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:22px;padding:26px}
+.card .dot{width:46px;height:46px;border-radius:46px;margin-bottom:18px}
+.card p{color:var(--dim);margin-top:10px}
+.card a{display:inline-block;margin-top:14px;font-weight:600}
+footer{background:var(--band);padding:48px 0;border-top:1px solid var(--line)}
+.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px;align-items:center}
+.foot a{margin-right:22px;font-weight:600}
+@media(max-width:900px){.hero,.tool{grid-template-columns:minmax(0,1fr)}.tool.flip .shot{order:0}.reels,.pages{grid-template-columns:minmax(0,1fr)}.reel{max-width:420px}}
+@media(max-width:520px){.phones{gap:10px}.phone{border-radius:18px;padding:5px}.phone video{border-radius:14px}}
+@media(prefers-reduced-motion:reduce){.phones .phone:nth-child(2){transform:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap hero">
+    <div>
+      <p class="who">Vivek Puhal · @thehoped</p>
+      <h1>Animated Reels and AI tools, built for creators who work smart</h1>
+      <p class="lead">I make faceless Reels about using AI at work, animate them in code, and build the small tools that keep the content coming.</p>
+      <div class="tags"><span>Motion design in code</span><span>AI for work</span><span>Instagram and YouTube Shorts</span><span>Web tools</span></div>
+    </div>
+    <div class="phones" id="heroPhones"></div>
+  </div>
+</header>
+
+<main>
+  <section id="reels">
+    <div class="wrap">
+      <h2>Reels animated in code, not edited by hand</h2>
+      <p class="intro">Each Reel is built frame by frame in code, so every card, caption and number moves on cue. Glass captions light up the key word, and every Reel ends with a follow line.</p>
+      <div class="reels" id="reelList"></div>
+      <p class="made">Sample Reels, 13 seconds each, 1080 × 1920. Names and numbers in them are examples.</p>
+    </div>
+  </section>
+
+  <section id="tools">
+    <div class="wrap">
+      <h2>Tools I built</h2>
+      <p class="intro">Two working web tools: one that writes Reels, and one that compares university fees abroad.</p>
+
+      <div class="tool">
+        <div>
+          <p class="kicker">Reel Script Writer</p>
+          <h3>Type a topic, get a ready-to-record Reel</h3>
+          <p>It turns one topic into a timed script, the caption and the comment-to-DM message, in English or Hinglish.</p>
+          <ul>
+            <li><b>Script:</b> scene by scene, with on-screen text, voiceover and visuals</li>
+            <li><b>Length:</b> 15, 30, 45 or 60 seconds</li>
+            <li><b>Caption:</b> with hashtags and a comment keyword</li>
+            <li><b>Auto-DM:</b> the message that goes out when someone comments</li>
+          </ul>
+        </div>
+        <div class="shot"><img src="img/reel-script-writer.jpg" alt="Reel Script Writer showing a 30-second script for writing a leave email to your boss" loading="lazy"></div>
+      </div>
+
+      <div class="tool flip">
+        <div>
+          <p class="kicker">Study abroad fee finder</p>
+          <h3>University fees for international students, side by side</h3>
+          <p>Yearly tuition from each university's official page, turned into rupees so families can compare countries at a glance.</p>
+          <ul>
+            <li><b>Coverage:</b> 51 programs at 33 universities in 7 countries</li>
+            <li><b>Filters:</b> country, state, city, government or private, field and level</li>
+            <li><b>Compare:</b> tick up to 3 programs side by side</li>
+            <li><b>Sources:</b> the official page behind every figure</li>
+          </ul>
+        </div>
+        <div class="shot"><img src="img/fee-finder.jpg" alt="Study abroad fee finder with lowest yearly tuition by country and filters" loading="lazy"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pages">
+    <div class="wrap">
+      <h2>Where the work goes live</h2>
+      <p class="intro">The pages and channels I run.</p>
+      <div class="pages" id="pageList"></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <h3>Vivek Puhal</h3>
+      <p style="color:var(--dim);margin-top:6px">Content, motion and AI tools · Dehradun, India</p>
+    </div>
+    <div>
+      <a href="https://www.instagram.com/thehoped/">Instagram @thehoped</a>
+      <a href="https://www.linkedin.com/in/vivekpuhal">LinkedIn</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const reels = [
+    {src: 'media/reply-in-10-seconds.mp4', poster: 'img/reply-in-10-seconds.jpg', title: 'Reply to your boss in 10 seconds', text: 'A prompt types itself, a timer runs and the email writes itself line by line.'},
+    {src: 'media/excel-in-plain-words.mp4', poster: 'img/excel-in-plain-words.jpg', title: 'Excel formulas in plain words', text: 'Ask in plain words, the formula appears, the right rows light up and the total counts up.'},
+    {src: 'media/one-prompt-seven-posts.mp4', poster: 'img/one-prompt-seven-posts.jpg', title: 'One prompt, seven posts', text: 'One prompt fans out into a full week of post ideas, ticked off day by day.'}
+  ];
+  const vid = r => `<div class="phone"><video src="${r.src}" poster="${r.poster}" autoplay muted loop playsinline preload="metadata" aria-label="${r.title}"></video></div>`;
+  document.getElementById('heroPhones').innerHTML = reels.map(vid).join('');
+  document.getElementById('reelList').innerHTML = reels.map(r => `<div class="reel">${vid(r)}<h3>${r.title}</h3><p>${r.text}</p></div>`).join('');
+
+  const pages = [
+    {name: '@thehoped', dot: 'conic-gradient(#3fe0d0,#8fdcff,#f6c453,#3fe0d0)', text: 'Instagram page on AI tools for work, hosted by my 3D character Goodgod. Motion Reels and carousels, and a free guide by DM when you comment.', link: 'https://www.instagram.com/thehoped/', label: 'Open on Instagram'},
+    {name: 'Inspiring Jin', dot: 'conic-gradient(#ffd84d,#ff7a6b,#7ef0d0,#ffd84d)', text: 'My second Instagram page, home of the 3D characters I am building.'},
+    {name: 'YouTube Shorts', dot: 'conic-gradient(#ff5a5a,#f6c453,#ff5a5a)', text: 'Short AI-for-work videos, made from my Reels and scheduled as YouTube Shorts.'}
+  ];
+  document.getElementById('pageList').innerHTML = pages.map(p => `<div class="card"><div class="dot" style="background:${p.dot}"></div><h3>${p.name}</h3><p>${p.text}</p>${p.link ? `<a href="${p.link}">${p.label}</a>` : ''}</div>`).join('');
+
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('video').forEach(v => { v.removeAttribute('autoplay'); v.pause(); v.controls = true; });
+  }
+}
+</script>
+</body>
+</html>
